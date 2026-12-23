@@ -1,0 +1,53 @@
+[
+  {
+    "question": "What libraries is FastAPI built on?",
+    "answerable": true,
+    "expected_title": "FastAPI Overview"
+  },
+  {
+    "question": "How are embeddings stored and compared in SQLite?",
+    "answerable": true,
+    "expected_title": "SQLite Vector and FTS5 Storage"
+  },
+  {
+    "question": "What chunk size and overlap does the chunker use?",
+    "answerable": true,
+    "expected_title": "Chunking Strategy"
+  },
+  {
+    "question": "Which IP ranges must an SSRF-safe URL fetcher block?",
+    "answerable": true,
+    "expected_title": "SSRF Protection Checklist"
+  },
+  {
+    "question": "How does Reciprocal Rank Fusion combine search results?",
+    "answerable": true,
+    "expected_title": "Hybrid Retrieval with RRF"
+  },
+  {
+    "question": "How does the React frontend update pending items?",
+    "answerable": true,
+    "expected_title": "React Frontend Architecture"
+  },
+  {
+    "question": "What does SQLite FTS5 provide?",
+    "answerable": true,
+    "expected_title": "SQLite Vector and FTS5 Storage"
+  },
+  {
+    "question": "Why does chunking split on word boundaries?",
+    "answerable": true,
+    "expected_title": "Chunking Strategy"
+  },
+  {
+    "question": "How do you configure Kubernetes ingress TLS certificates?",
+    "answerable": false,
+    "expected_title": null
+  },
+  {
+    "question": "What is the average surface temperature on Neptune?",
+    "answerable": false,
+    "expected_title": null
+  }
+]
+

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "FastAPI Overview",
+    "content": "FastAPI is a modern Python web framework built on Starlette and Pydantic v2. It validates request and response schemas automatically and supports BackgroundTasks for lightweight async jobs."
+  },
+  {
+    "title": "SQLite Vector and FTS5 Storage",
+    "content": "Embeddings can be stored in SQLite as float32 BLOBs and compared in memory using NumPy cosine similarity. SQLite FTS5 provides BM25 keyword search over the same chunks."
+  },
+  {
+    "title": "Chunking Strategy",
+    "content": "Paragraph-then-sentence chunking targets 800 characters per chunk with 150 characters of overlap. Splitting on word boundaries prevents cutting words in half and preserves context across boundaries."
+  },
+  {
+    "title": "SSRF Protection Checklist",
+    "content": "Server-side URL fetchers must allow only http and https schemes, resolve DNS, and block private, loopback, link-local, and reserved IP addresses on every redirect."
+  },
+  {
+    "title": "Hybrid Retrieval with RRF",
+    "content": "Reciprocal Rank Fusion combines ranked lists from vector similarity and keyword search using 1 / (60 + rank). This balances semantic recall with exact keyword matches."
+  },
+  {
+    "title": "React Frontend Architecture",
+    "content": "The frontend uses React 19 with Vite, plain JavaScript hooks, and plain CSS. Polling via useItems updates pending and processing items until they become ready or failed."
+  }
+]
+
